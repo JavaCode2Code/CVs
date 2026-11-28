@@ -1,0 +1,6 @@
+Java Backend Developer
+
+Profile: Build and maintain reliable backend services using Java and Spring Boot. Design REST APIs and microservice-based systems; work with SQL databases and JPA/Hibernate; write automated tests with JUnit or Mockito; manage builds with Maven or Gradle; and collaborate using Git and CI/CD. Experience with Docker, cloud platforms (AWS, Azure, or GCP), and Kafka or other messaging systems is valuable.
+
+Core skills: Java, Spring Boot, REST APIs, microservices, SQL, JPA/Hibernate, Maven/Gradle, automated testing, Git, CI/CD.
+Additional skills: Docker, AWS/Azure/GCP, Kafka, messaging.
